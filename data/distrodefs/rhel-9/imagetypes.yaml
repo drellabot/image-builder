@@ -284,6 +284,7 @@
     exclude:
       - "aic94xx-firmware"
       - "alsa-firmware"
+      - "alsa-lib"
       - "alsa-tools-firmware"
       - "biosdevname"
       - "firewalld"
@@ -2202,8 +2203,6 @@ image_types:
     package_sets:
       os:
         - *ec2_base_pkgset
-        - exclude:
-            - "alsa-lib"
     blueprint:
       supported_options: *supported_options_disk
 
@@ -2239,8 +2238,6 @@ image_types:
             - "fence-agents-all"
             - "pacemaker"
             - "pcs"
-          exclude:
-            - "alsa-lib"
     blueprint:
       supported_options: *supported_options_disk
 
